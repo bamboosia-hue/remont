@@ -1,0 +1,22 @@
+Salon:
+Kategoria | Opis zadania / zakup | Odpowiedzialny | Planowana data rozpoczęcia | Planowana data zakończenia | Rzeczywista data rozpoczęcia | Rzeczywista data zakończenia | Status | Planowany koszt | Rzeczywisty koszt | Odchylenie kosztu | Notatki/uwagi
+
+Kuchnia:
+Kategoria | Opis zadania / zakup | Odpowiedzialny | Planowana data rozpoczęcia | Planowana data zakończenia | Rzeczywista data rozpoczęcia | Rzeczywista data zakończenia | Status | Planowany koszt | Rzeczywisty koszt | Odchylenie kosztu | Notatki/uwagi
+
+Hol:
+Kategoria | Opis zadania / zakup | Odpowiedzialny | Planowana data rozpoczęcia | Planowana data zakończenia | Rzeczywista data rozpoczęcia | Rzeczywista data zakończenia | Status | Planowany koszt | Rzeczywisty koszt | Odchylenie kosztu | Notatki/uwagi
+
+Łazienka:
+Kategoria | Opis zadania / zakup | Odpowiedzialny | Planowana data rozpoczęcia | Planowana data zakończenia | Rzeczywista data rozpoczęcia | Rzeczywista data zakończenia | Status | Planowany koszt | Rzeczywisty koszt | Odchylenie kosztu | Notatki/uwagi
+
+Dashboard:
+Budżet całkowity (do wpisania)
+Suma kosztów planowanych: =SUM(Salon!I2:I100;Kuchnia!I2:I100;Hol!I2:I100;Łazienka!I2:I100)
+Suma kosztów rzeczywistych: =SUM(Salon!J2:J100;Kuchnia!J2:J100;Hol!J2:J100;Łazienka!J2:J100)
+Odchylenie sumy: =B4-B3
+Pozostało do budżetu: =B2-B4
+% wykorzystania budżetu: =B4/B2*100
+% zaawansowania prac: =ROUND((COUNTIF(Salon!H2:H100;"Wykonano") + COUNTIF(Kuchnia!H2:H100;"Wykonano") + COUNTIF(Hol!H2:H100;"Wykonano") + COUNTIF(Łazienka!H2:H100;"Wykonano"))/(COUNTA(Salon!A2:A100) + COUNTA(Kuchnia!A2:A100) + COUNTA(Hol!A2:A100) + COUNTA(Łazienka!A2:A100))*100,0) & "%"
+Koszt planowany wg pomieszczeń: Salon: =SUM(Salon!I2:I100) Kuchnia: =SUM(Kuchnia!I2:I100) Hol: =SUM(Hol!I2:I100) Łazienka: =SUM(Łazienka!I2:I100)
+Koszt rzeczywisty wg pomieszczeń: Salon: =SUM(Salon!J2:J100) Kuchnia: =SUM(Kuchnia!J2:J100) Hol: =SUM(Hol!J2:J100) Łazienka: =SUM(Łazienka!J2:J100)
